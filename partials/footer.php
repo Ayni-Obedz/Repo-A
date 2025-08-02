@@ -67,7 +67,7 @@
                                 <ul>
                                     <li><a href="<?php echo home_url( '/silverspring' ); ?>">Silverspring</a></li>
                                     <li><a href="<?php echo home_url( '/venice' ); ?>">The venice</a></li>
-                                    <li><a href="#">The Orchid</a></li>
+                                    <li><a href="<?php echo home_url( '/bridgewater' ); ?>">Bridgewater</a></li>
                                 </ul>
                             </div>
                         </div>
