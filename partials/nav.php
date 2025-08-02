@@ -44,11 +44,11 @@
                                                 <div class="dropdown-inner" data-aos="fade-down" data-aos-duration="800" data-aos-delay="300">
                                                     <a href="#">
                                                         <img src="<?php echo get_template_directory_uri(); ?>/images/icon03.png" alt="" />
-                                                        <h2>The Orchid</h2>
-                                                        <p>Coming soon</p>
+                                                        <h2>Bridgewater</h2>
+                                                        <p>BridgeWater presents a curated collection of residential offerings, each one crafted to excite, impress, and elevate your lifestyle</p>
                                                     </a>
                                                     <div class="text-end">
-                                                        <a href="#" class="learn-more">Learn More</a>
+                                                        <a href="<?php echo home_url( '/bridgewater' ); ?>" class="learn-more">Learn More</a>
                                                     </div>
                                                 </div>
                                             </div>
