@@ -113,7 +113,7 @@
                     <div class="col-md-5 d-flex align-items-center">
                         <div class="venicelike-content">
                             <h2>Live The Dream</h2>
-                            <p>BreadWater presents a curated collection of residential offerings, each one crafted to excite, impress, and elevate your lifestyle. Enjoy the serenity of a family-friendly environment designed for comfort and connection. Our homes are thoughtfully crafted to provide ample living areas in a safe, secure, and peaceful setting.</p>
+                            <p>Bridgewater presents a curated collection of residential offerings, each one crafted to excite, impress, and elevate your lifestyle. Enjoy the serenity of a family-friendly environment designed for comfort and connection. Our homes are thoughtfully crafted to provide ample living areas in a safe, secure, and peaceful setting.</p>
                             <p>Ideally located with close proximity to Jonaith Hotel, Novare Mall, Lagos Business School, and other key landmarks, our estate offers a perfect blend of convenience and tranquility.</p>
                             <a href="#viewOffer" class="green-btn">VIEW OFFER</a>
                         </div>
