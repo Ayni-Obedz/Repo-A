@@ -88,19 +88,15 @@
                     </div>
                     <!--  -->
 
-                    <!-- <div class="col-md-6">
+                    <div class="col-md-6">
                         <div class="venice-slider">
                             <div class="veniceSlider">
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/36.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/35.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/34.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/37.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/38.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/39.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/40.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
+                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/estate-scooters-and-byclces.webp" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
+                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/ev-charging-station.webp" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
+                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/land-img.png" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
                             </div>
                         </div>
-                    </div> -->
+                    </div>
                     <!--  -->
                 </div>
             </div>
