@@ -606,8 +606,8 @@
                 <h2>LOCATION</h2>
                 <div class="row">
                     <div class="col-md-12">
-                        <div class="map">
-                            <iframe id="gmap_canvas" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15856.918999514704!2d3.6154666!3d6.4925674!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x674a2dd632acf1a!2sThe%20Venice!5e0!3m2!1sen!2sus!4v1648226205485!5m2!1sen!2sus" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                        <div class="map"> https://goo.gl/maps/Dzizpq6MX3gPzqLK6
+                            <iframe id="gmap_canvas" src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3964.299786058482!2d3.6148694749926094!3d6.4836666935082725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMjknMDEuMiJOIDPCsDM3JzAyLjgiRQ!5e0!3m2!1sen!2sng!4v1754305361276!5m2!1sen!2sng" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
                         </div>
                     </div>
                 </div>
