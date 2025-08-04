@@ -45,7 +45,7 @@
                                                     <a href="#">
                                                         <img src="<?php echo get_template_directory_uri(); ?>/images/icon03.png" alt="" />
                                                         <h2>Bridgewater</h2>
-                                                        <p>BridgeWater presents a curated collection of residential offerings, each one crafted to excite, impress, and elevate your lifestyle</p>
+                                                        <p>Built to explore the endless possibilities of serenity. Bridgwater offers a lifestyle you look forward to - a home to epic views of the marina, lush greenery, and a futuristic community.</p>
                                                     </a>
                                                     <div class="text-end">
                                                         <a href="<?php echo home_url( '/bridgewater' ); ?>" class="learn-more">Learn More</a>

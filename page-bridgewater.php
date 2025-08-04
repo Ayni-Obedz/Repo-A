@@ -88,19 +88,15 @@
                     </div>
                     <!--  -->
 
-                    <!-- <div class="col-md-6">
+                    <div class="col-md-6">
                         <div class="venice-slider">
                             <div class="veniceSlider">
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/36.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/35.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/34.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/37.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/38.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/39.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
-                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/40.jpg" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
+                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/estate-scooters-and-byclces.webp" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
+                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/ev-charging-station.webp" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
+                                <div class="position-relative"><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/land-img.png" alt="" /> <span>Exclusive Discount from propertypro.ng</span></div>
                             </div>
                         </div>
-                    </div> -->
+                    </div>
                     <!--  -->
                 </div>
             </div>
@@ -113,7 +109,7 @@
                     <div class="col-md-5 d-flex align-items-center">
                         <div class="venicelike-content">
                             <h2>Live The Dream</h2>
-                            <p>BreadWater presents a curated collection of residential offerings, each one crafted to excite, impress, and elevate your lifestyle. Enjoy the serenity of a family-friendly environment designed for comfort and connection. Our homes are thoughtfully crafted to provide ample living areas in a safe, secure, and peaceful setting.</p>
+                            <p>Bridgewater presents a curated collection of residential offerings, each one crafted to excite, impress, and elevate your lifestyle. Enjoy the serenity of a family-friendly environment designed for comfort and connection. Our homes are thoughtfully crafted to provide ample living areas in a safe, secure, and peaceful setting.</p>
                             <p>Ideally located with close proximity to Jonaith Hotel, Novare Mall, Lagos Business School, and other key landmarks, our estate offers a perfect blend of convenience and tranquility.</p>
                             <a href="#viewOffer" class="green-btn">VIEW OFFER</a>
                         </div>
@@ -232,7 +228,7 @@
                                         <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" />
                                         <h3>SERVICED PLOTS</h3>
                                         <p>Land - 500SQM</p>
-                                        <a href="#offer04" class="green-btn">View Offer</a>
+                                        <a href="#offer03a" class="green-btn">View Offer</a>
                                     </div>
                                 </div>
                                 <!--  -->
@@ -241,7 +237,7 @@
                                         <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" />
                                         <h3>SERVICED PLOTS</h3>
                                         <p>Land - 300SQM</p>
-                                        <a href="#offer04" class="green-btn">View Offer</a>
+                                        <a href="#offer03b" class="green-btn">View Offer</a>
                                     </div>
                                 </div>
                             
@@ -261,6 +257,7 @@
                         <div class="offer-left">
                             <div class="offer-title">3 Bedroom Terrace + BQ</div>
                             <div class="offerSlider">
+                                <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/main-building.png" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/livingroom.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/bedroom-1.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/bedroom.jpg" alt="" /></div>
@@ -368,6 +365,7 @@
                         <div class="offer-left">
                             <div class="offer-title">2 Bedroom Terrace + BQ</div>
                             <div class="offerSlider">
+                                <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/m-building.webp" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/living room.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/dining area.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/bedroom.jpg" alt="" /></div>
@@ -469,12 +467,12 @@
         </section>
         <!-- offer-section -->
 
-        <section class="offer-section" id="offer03">
+        <section class="offer-section" id="offer03a">
             <div class="container">
                 <div class="row">
                     <div class="col-md-6 col-lg-7">
                         <div class="offer-left">
-                            <div class="offer-title">SERVICED PLOTS</div>
+                            <div class="offer-title">500 SQM</div>
                             <div class="offerSlider">
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-img.png" alt="" /></div>
@@ -485,7 +483,7 @@
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/21.jpg" alt="" /></div> -->
                             </div>
                             <!--  -->
-                            <p>All properties are delivered in carcass (Without External Finishing)</p>
+                            <p>SERVICED PLOTS</p>
                             <ul class="details-list">
                                 <!-- <li><a class="green-btn" target="_blank" href="https://homeland.africa/wp-content/uploads/2023/11/new_Venice_Floor_Plans.pdf"> View Floor Plans </a></li> -->
                                 <li><a class="green-btn" target="_blank" href="https://homeland.africa/wp-content/uploads/2023/11/BRIDGEWATER.pdf"> Download Brochure </a></li>
@@ -512,12 +510,12 @@
         </section>
 
 
-        <section class="offer-section" id="offer04">
+        <section class="offer-section" id="offer03b">
             <div class="container">
                 <div class="row">
                     <div class="col-md-6 col-lg-7">
                         <div class="offer-left">
-                            <div class="offer-title">SERVICED PLOTS</div>
+                            <div class="offer-title">300 SQM</div>
                             <div class="offerSlider">
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-img.png" alt="" /></div>
@@ -536,7 +534,7 @@
                     <div class="col-md-6 col-lg-5">
                         <div class="offer-right">
                             <ul class="properties-detail">
-                                <li><span>Land</span> <span> 300SQM</span></li>
+                                <li><span>Land</span> <span> SERVICED PLOTS</span></li>
                             </ul>
                             <ul class="properties-detail">
                                 <li><span>Outright payment</span> <span>₦80,000,000</span></li>
@@ -563,10 +561,10 @@
                     <div class="col-6 col-md-3">
                         <div class="neighbourhood-block">
                             <a href="#">
-                                <img src="<?php echo get_template_directory_uri(); ?>/images/image09.png" alt="" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/landmarks/blenco-lekki.jpeg" alt="" />
                                 <span>
-                                    Lekki Conservative <br />
-                                    Center
+                                    Blenco <br />
+                                    Lekki
                                 </span>
                             </a>
                         </div>
@@ -575,10 +573,10 @@
                     <div class="col-6 col-md-3">
                         <div class="neighbourhood-block">
                             <a href="#">
-                                <img src="<?php echo get_template_directory_uri(); ?>/images/image10.png" alt="" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/landmarks/novare-mall.png" alt="" />
                                 <span>
-                                    Lagos Business <br />
-                                    School
+                                    Novare <br />
+                                    Mall
                                 </span>
                             </a>
                         </div>
@@ -587,10 +585,9 @@
                     <div class="col-6 col-md-3">
                         <div class="neighbourhood-block">
                             <a href="#">
-                                <img src="<?php echo get_template_directory_uri(); ?>/images/image11.png" alt="" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/landmarks/skymall.jpg" alt="" />
                                 <span>
-                                    Lakowe Golf <br />
-                                    Course
+                                    Skymall <br />
                                 </span>
                             </a>
                         </div>
@@ -606,8 +603,8 @@
                 <h2>LOCATION</h2>
                 <div class="row">
                     <div class="col-md-12">
-                        <div class="map">
-                            <iframe id="gmap_canvas" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15856.918999514704!2d3.6154666!3d6.4925674!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x674a2dd632acf1a!2sThe%20Venice!5e0!3m2!1sen!2sus!4v1648226205485!5m2!1sen!2sus" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                        <div class="map"> https://goo.gl/maps/Dzizpq6MX3gPzqLK6
+                            <iframe id="gmap_canvas" src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3964.299786058482!2d3.6148694749926094!3d6.4836666935082725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMjknMDEuMiJOIDPCsDM3JzAyLjgiRQ!5e0!3m2!1sen!2sng!4v1754305361276!5m2!1sen!2sng" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
                         </div>
                     </div>
                 </div>
