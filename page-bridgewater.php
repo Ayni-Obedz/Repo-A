@@ -228,7 +228,7 @@
                                         <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" />
                                         <h3>SERVICED PLOTS</h3>
                                         <p>Land - 500SQM</p>
-                                        <a href="#offer04" class="green-btn">View Offer</a>
+                                        <a href="#offer03a" class="green-btn">View Offer</a>
                                     </div>
                                 </div>
                                 <!--  -->
@@ -237,7 +237,7 @@
                                         <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" />
                                         <h3>SERVICED PLOTS</h3>
                                         <p>Land - 300SQM</p>
-                                        <a href="#offer04" class="green-btn">View Offer</a>
+                                        <a href="#offer03b" class="green-btn">View Offer</a>
                                     </div>
                                 </div>
                             
@@ -257,6 +257,7 @@
                         <div class="offer-left">
                             <div class="offer-title">3 Bedroom Terrace + BQ</div>
                             <div class="offerSlider">
+                                <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/main-building.png" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/livingroom.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/bedroom-1.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/3-bed-teracce/bedroom.jpg" alt="" /></div>
@@ -364,6 +365,7 @@
                         <div class="offer-left">
                             <div class="offer-title">2 Bedroom Terrace + BQ</div>
                             <div class="offerSlider">
+                                <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/m-building.webp" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/living room.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/dining area.jpg" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/2-bed-terrace/bedroom.jpg" alt="" /></div>
@@ -465,12 +467,12 @@
         </section>
         <!-- offer-section -->
 
-        <section class="offer-section" id="offer03">
+        <section class="offer-section" id="offer03a">
             <div class="container">
                 <div class="row">
                     <div class="col-md-6 col-lg-7">
                         <div class="offer-left">
-                            <div class="offer-title">SERVICED PLOTS</div>
+                            <div class="offer-title">500 SQM</div>
                             <div class="offerSlider">
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-img.png" alt="" /></div>
@@ -481,7 +483,7 @@
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/21.jpg" alt="" /></div> -->
                             </div>
                             <!--  -->
-                            <p>All properties are delivered in carcass (Without External Finishing)</p>
+                            <p>SERVICED PLOTS</p>
                             <ul class="details-list">
                                 <!-- <li><a class="green-btn" target="_blank" href="https://homeland.africa/wp-content/uploads/2023/11/new_Venice_Floor_Plans.pdf"> View Floor Plans </a></li> -->
                                 <li><a class="green-btn" target="_blank" href="https://homeland.africa/wp-content/uploads/2023/11/BRIDGEWATER.pdf"> Download Brochure </a></li>
@@ -508,12 +510,12 @@
         </section>
 
 
-        <section class="offer-section" id="offer04">
+        <section class="offer-section" id="offer03b">
             <div class="container">
                 <div class="row">
                     <div class="col-md-6 col-lg-7">
                         <div class="offer-left">
-                            <div class="offer-title">SERVICED PLOTS</div>
+                            <div class="offer-title">300 SQM</div>
                             <div class="offerSlider">
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-image.png" alt="" /></div>
                                 <div><img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/serviced-plot/land-img.png" alt="" /></div>
@@ -532,7 +534,7 @@
                     <div class="col-md-6 col-lg-5">
                         <div class="offer-right">
                             <ul class="properties-detail">
-                                <li><span>Land</span> <span> 300SQM</span></li>
+                                <li><span>Land</span> <span> SERVICED PLOTS</span></li>
                             </ul>
                             <ul class="properties-detail">
                                 <li><span>Outright payment</span> <span>₦80,000,000</span></li>
@@ -559,10 +561,10 @@
                     <div class="col-6 col-md-3">
                         <div class="neighbourhood-block">
                             <a href="#">
-                                <img src="<?php echo get_template_directory_uri(); ?>/images/image09.png" alt="" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/landmarks/blenco-lekki.jpeg" alt="" />
                                 <span>
-                                    Lekki Conservative <br />
-                                    Center
+                                    Blenco <br />
+                                    Lekki
                                 </span>
                             </a>
                         </div>
@@ -571,10 +573,10 @@
                     <div class="col-6 col-md-3">
                         <div class="neighbourhood-block">
                             <a href="#">
-                                <img src="<?php echo get_template_directory_uri(); ?>/images/image10.png" alt="" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/landmarks/novare-mall.png" alt="" />
                                 <span>
-                                    Lagos Business <br />
-                                    School
+                                    Novare <br />
+                                    Mall
                                 </span>
                             </a>
                         </div>
@@ -583,7 +585,7 @@
                     <div class="col-6 col-md-3">
                         <div class="neighbourhood-block">
                             <a href="#">
-                                <img src="<?php echo get_template_directory_uri(); ?>/images/image11.png" alt="" />
+                                <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/landmarks/skymall.jpg" alt="" />
                                 <span>
                                     Lakowe Golf <br />
                                     Course
