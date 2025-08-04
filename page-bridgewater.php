@@ -587,8 +587,7 @@
                             <a href="#">
                                 <img src="<?php echo get_template_directory_uri(); ?>/images/bridgewater/landmarks/skymall.jpg" alt="" />
                                 <span>
-                                    Lakowe Golf <br />
-                                    Course
+                                    Skymall <br />
                                 </span>
                             </a>
                         </div>
